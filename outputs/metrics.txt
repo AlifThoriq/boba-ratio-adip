@@ -1,0 +1,20 @@
+Jumlah citra uji : 5
+MAE rasio        : 3.94 poin persen
+IoU rata-rata    : 0.7403
+Precision        : 0.7522
+Recall           : 0.9785
+F1-score         : 0.8501
+
+Per kondisi pencahayaan:
+          abs_error_pp    IoU  Precision  Recall     F1
+lighting                                               
+poto1             6.32  0.726      0.737   0.979  0.841
+poto2             6.60  0.782      0.785   0.996  0.878
+poto3             1.16  0.693      0.725   0.940  0.819
+poto4             3.02  0.799      0.808   0.986  0.888
+poto5             2.58  0.701      0.706   0.990  0.824
+
+Per jumlah boba:
+        abs_error_pp   IoU  Precision  Recall    F1
+amount                                             
+-              3.936  0.74      0.752   0.978  0.85

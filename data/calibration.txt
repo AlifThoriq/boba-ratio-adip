@@ -1,0 +1,4 @@
+# Daftar data kalibrasi (satu nama file per baris, tanpa ekstensi). File ini TIDAK ikut evaluasi.
+terkontrol_sedikit_01
+terkontrol_sedang_01
+bervariasi_banyak_01
